@@ -1,5 +1,7 @@
 # Image Captioning Project
 
+> Follows Jason Brownlee's tutorial, [Develop a Deep Learning Model to Automatically Describe Photographs](https://machinelearningmastery.com/develop-a-deep-learning-caption-generation-model-in-python/).
+
 This project implements an end-to-end Image Captioning system using VGG16, CNN, and LSTM. It generates descriptive captions for input images by combining the power of convolutional neural networks (CNN) for image feature extraction and long short-term memory (LSTM) networks for language modeling.
 
 ## Overview
